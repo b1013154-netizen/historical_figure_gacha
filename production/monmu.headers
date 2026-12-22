@@ -1,0 +1,24 @@
+HTTP/1.1 302 Found
+date: Thu, 10 Dec 2026 18:07:15 GMT
+server: mw-web.eqiad.migration-656cc45f47-vc2qn
+content-length: 0
+content-type: text/html; charset=UTF-8
+cache-control: private, s-maxage=0, max-age=0, must-revalidate, no-transform
+
+HTTP/1.1 301 Moved Permanently
+date: Thu, 10 Dec 2026 18:04:30 GMT
+server: mw-web.eqiad.migration-656cc45f47-7hd4c
+last-modified: Thu, 10 Dec 2026 18:04:30 GMT
+content-length: 0
+content-type: text/html; charset=UTF-8
+cache-control: private, s-maxage=0, max-age=0, must-revalidate, no-transform
+
+HTTP/1.1 200 OK
+content-type: image/jpeg
+content-disposition: inline;filename*=UTF-8''Emperor_Monmu.jpg
+last-modified: Tue, 21 Jul 2026 15:10:03 GMT
+content-length: 96638
+date: Thu, 10 Dec 2026 18:01:31 GMT
+server: envoy
+accept-ranges: bytes
+
